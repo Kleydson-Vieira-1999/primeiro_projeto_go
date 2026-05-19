@@ -1,0 +1,5 @@
+https://tools-httpstatus.pickup-services.com/100
+https://tools-httpstatus.pickup-services.com/200
+https://tools-httpstatus.pickup-services.com/300
+https://tools-httpstatus.pickup-services.com/400
+https://tools-httpstatus.pickup-services.com/500
